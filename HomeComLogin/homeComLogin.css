@@ -311,33 +311,42 @@ img {
   font-weight: 500;
 }
 
-/* Filtros em Pílula */
-.filtros-categoria {
+/* Navegação em Abas (Estilo Segunda Imagem) */
+.abas-navegacao {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 24px;
+  gap: 36px;
+  border-bottom: 1px solid var(--borda-sutil);
+  margin-bottom: 26px;
 }
 
-.pilula-filtro {
-  background-color: var(--fundo-input);
-  color: var(--texto-secundario);
-  font-size: 0.82rem;
+.aba-item {
+  position: relative;
+  padding: 10px 0 14px;
+  font-size: 0.92rem;
   font-weight: 500;
-  padding: 7px 16px;
-  border-radius: 999px;
-  transition: background-color 0.2s, color 0.2s;
+  color: var(--texto-secundario);
+  transition: color 0.2s;
 }
 
-.pilula-filtro:hover {
-  background-color: var(--fundo-cartao-hover);
+.aba-item:hover {
   color: var(--texto-principal);
 }
 
-.pilula-filtro.ativo {
-  background-color: #ffffff;
-  color: #050507;
-  font-weight: 600;
+.aba-item.ativo {
+  color: var(--texto-principal);
+  font-weight: 700;
+}
+
+.aba-item.ativo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2.5px;
+  background-color: var(--roxo-principal);
+  border-radius: 999px;
 }
 
 /* Banner Destaque */
