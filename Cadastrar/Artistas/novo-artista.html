@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MusicHub Admin — Artistas</title>
+  <title>MusicHub Admin — Novo artista</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="listar-artistas.css">
+  <link rel="stylesheet" href="novo-artista.css">
 </head>
 <body id="topo">
 
@@ -108,244 +108,140 @@
       <nav class="caminho-navegacao" aria-label="Localização">
         <a href="admin-usuarios.html">Admin</a>
         <span>/</span>
-        <span class="atual">Artistas</span>
+        <a href="admin-artistas.html">Artistas</a>
+        <span>/</span>
+        <span class="atual">Novo artista</span>
       </nav>
 
+      <!-- Link Voltar -->
+      <a href="admin-artistas.html" class="link-voltar">
+        <span>&larr;</span>
+        <span>Voltar para artistas</span>
+      </a>
+
       <!-- Cabeçalho da Página -->
-      <section class="cabecalho-pagina">
-        <div>
-          <h1>Artistas</h1>
-          <p>Conecte novas vozes ao universo MusicHub.</p>
-        </div>
+      <header class="cabecalho-pagina">
+        <h1>Novo artista</h1>
+        <p>Apresente uma nova voz à sua comunidade.</p>
+      </header>
 
-        <a href="#novo-artista" class="botao-primario">
-          <span>+</span>
-          <span>Novo artista</span>
-        </a>
-      </section>
+      <!-- Formulário Principal em Duas Colunas -->
+      <form class="grade-novo-artista" id="form-novo-artista">
+        <!-- Coluna Esquerda -->
+        <div class="coluna-esquerda">
+          <section class="cartao-bloco">
+            <h2>Informações do artista</h2>
 
-      <!-- Cartões de Métricas -->
-      <section class="grade-metricas">
-        <article class="cartao-metrica">
-          <div class="topo-metrica">
-            <span>Total de artistas</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/>
-              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-              <line x1="12" y1="19" x2="12" y2="22"/>
-            </svg>
-          </div>
-          <strong class="valor-metrica">1.284</strong>
-        </article>
-
-        <article class="cartao-metrica">
-          <div class="topo-metrica">
-            <span>Artistas ativos</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/>
-              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-              <line x1="12" y1="19" x2="12" y2="22"/>
-            </svg>
-          </div>
-          <strong class="valor-metrica">1.256</strong>
-        </article>
-
-        <article class="cartao-metrica">
-          <div class="topo-metrica">
-            <span>Artistas inativos</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/>
-              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-              <line x1="12" y1="19" x2="12" y2="22"/>
-            </svg>
-          </div>
-          <strong class="valor-metrica">28</strong>
-        </article>
-      </section>
-
-      <!-- Barra de Pesquisa e Filtros -->
-      <section class="barra-ferramentas">
-        <div class="campo-pesquisa">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="7"/>
-            <path d="M20 20l-3.5-3.5"/>
-          </svg>
-          <input type="text" placeholder="Buscar por nome do artista">
-        </div>
-
-        <div class="seletor-filtro">
-          <select aria-label="Filtrar por status">
-            <option value="todos" selected>Status: Todos</option>
-            <option value="ativos">Status: Ativos</option>
-            <option value="inativos">Status: Inativos</option>
-          </select>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M6 9l6 6 6-6"/>
-          </svg>
-        </div>
-
-        <div class="seletor-filtro">
-          <select aria-label="Filtrar por género">
-            <option value="todos" selected>Gênero: Todos</option>
-            <option value="pop-alternativo">Pop alternativo</option>
-            <option value="indie-brasileiro">Indie brasileiro</option>
-            <option value="rnb-soul">R&amp;B e soul</option>
-          </select>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M6 9l6 6 6-6"/>
-          </svg>
-        </div>
-
-        <button type="button" class="botao-filtros">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="4" y1="6" x2="20" y2="6"/>
-            <line x1="7" y1="12" x2="17" y2="12"/>
-            <line x1="10" y1="18" x2="14" y2="18"/>
-          </svg>
-          <span>Filtros</span>
-        </button>
-      </section>
-
-      <!-- Tabela de Artistas -->
-      <section class="cartao-tabela">
-        <div class="cabecalho-tabela">
-          <label class="checkbox-custom">
-            <input type="checkbox" aria-label="Selecionar todos">
-            <span></span>
-          </label>
-          <span class="coluna-ordenavel">Artista <small>&#8597;</small></span>
-          <span class="coluna-ordenavel">Gênero <small>&#8597;</small></span>
-          <span class="coluna-ordenavel">Músicas <small>&#8597;</small></span>
-          <span class="coluna-ordenavel">Status <small>&#8597;</small></span>
-          <span class="coluna-ordenavel alinhar-direita">Ações <small>&#8597;</small></span>
-        </div>
-
-        <!-- Linha 1 -->
-        <div class="linha-tabela">
-          <label class="checkbox-custom">
-            <input type="checkbox" aria-label="Selecionar Luna Martins">
-            <span></span>
-          </label>
-          <div class="celula-artista">
-            <img src="../VisaoAdm.imgs/image_26b303.png" alt="Luna Martins" class="foto-artista-tabela">
-            <div class="info-artista-tabela">
-              <strong>Luna Martins</strong>
-              <span>@lunamartins</span>
+            <div class="grupo-campo">
+              <label for="nome-artistico">Nome artístico <span>*</span></label>
+              <input type="text" id="nome-artistico" name="nomeArtistico" placeholder="Como o artista é conhecido?" required>
             </div>
-          </div>
-          <div class="texto-coluna">Pop alternativo</div>
-          <div class="texto-coluna">24</div>
-          <div>
-            <span class="selo-status ativo"><i></i> Ativo</span>
-          </div>
-          <div class="acoes-linha">
-            <button type="button" class="botao-acao-tabela" aria-label="Editar Luna Martins">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 20h9"/>
-                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
-              </svg>
-            </button>
-            <button type="button" class="botao-acao-tabela remover" aria-label="Excluir Luna Martins">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <polyline points="3 6 5 6 21 6"/>
-                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
-              </svg>
-            </button>
-          </div>
-        </div>
 
-        <!-- Linha 2 -->
-        <div class="linha-tabela">
-          <label class="checkbox-custom">
-            <input type="checkbox" aria-label="Selecionar Theo Costa">
-            <span></span>
-          </label>
-          <div class="celula-artista">
-            <img src="../VisaoAdm.imgs/image_26b2e6.jpg" alt="Theo Costa" class="foto-artista-tabela">
-            <div class="info-artista-tabela">
-              <strong>Theo Costa</strong>
-              <span>@theocosta</span>
+            <div class="grade-dois-campos">
+              <div class="grupo-campo">
+                <label for="genero-artista">Gênero principal <span>*</span></label>
+                <div class="campo-select">
+                  <select id="genero-artista" name="genero" required>
+                    <option value="" disabled selected>Selecione um gênero</option>
+                    <option value="pop-alternativo">Pop alternativo</option>
+                    <option value="indie-brasileiro">Indie brasileiro</option>
+                    <option value="rnb-soul">R&amp;B e soul</option>
+                    <option value="eletronica">Eletrônica</option>
+                    <option value="mpb">MPB</option>
+                  </select>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9l6 6 6-6"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="grupo-campo">
+                <label for="pais-origem">País de origem</label>
+                <div class="campo-select">
+                  <select id="pais-origem" name="pais">
+                    <option value="brasil" selected>Brasil</option>
+                    <option value="portugal">Portugal</option>
+                    <option value="estados-unidos">Estados Unidos</option>
+                    <option value="reino-unido">Reino Unido</option>
+                  </select>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9l6 6 6-6"/>
+                  </svg>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="texto-coluna">Indie brasileiro</div>
-          <div class="texto-coluna">18</div>
-          <div>
-            <span class="selo-status ativo"><i></i> Ativo</span>
-          </div>
-          <div class="acoes-linha">
-            <button type="button" class="botao-acao-tabela" aria-label="Editar Theo Costa">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 20h9"/>
-                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
-              </svg>
-            </button>
-            <button type="button" class="botao-acao-tabela remover" aria-label="Excluir Theo Costa">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <polyline points="3 6 5 6 21 6"/>
-                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
-              </svg>
-            </button>
-          </div>
-        </div>
 
-        <!-- Linha 3 -->
-        <div class="linha-tabela">
-          <label class="checkbox-custom">
-            <input type="checkbox" aria-label="Selecionar Maya Santos">
-            <span></span>
-          </label>
-          <div class="celula-artista">
-            <img src="../VisaoAdm.imgs/image_26b326.png" alt="Maya Santos" class="foto-artista-tabela">
-            <div class="info-artista-tabela">
-              <strong>Maya Santos</strong>
-              <span>@mayasantos</span>
+            <div class="grupo-campo">
+              <label for="biografia-artista">Biografia</label>
+              <textarea id="biografia-artista" name="biografia" maxlength="1000" rows="4" placeholder="Conte a história, as influências e o universo do artista..."></textarea>
+              <span class="contador-caracteres" id="contador-biografia">0 / 1.000 caracteres</span>
             </div>
+
+            <div class="grupo-campo">
+              <label for="link-oficial">Link oficial</label>
+              <input type="url" id="link-oficial" name="linkOficial" placeholder="https://">
+            </div>
+          </section>
+
+          <!-- Botões de Ação -->
+          <div class="barra-acoes-formulario">
+            <a href="admin-artistas.html" class="botao-cancelar">Cancelar</a>
+            <button type="submit" class="botao-cadastrar">Cadastrar artista</button>
           </div>
-          <div class="texto-coluna">R&amp;B e soul</div>
-          <div class="texto-coluna">12</div>
-          <div>
-            <span class="selo-status ativo"><i></i> Ativo</span>
-          </div>
-          <div class="acoes-linha">
-            <button type="button" class="botao-acao-tabela" aria-label="Editar Maya Santos">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 20h9"/>
-                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
-              </svg>
-            </button>
-            <button type="button" class="botao-acao-tabela remover" aria-label="Excluir Maya Santos">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <polyline points="3 6 5 6 21 6"/>
-                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
-              </svg>
-            </button>
-          </div>
+
+          <p class="aviso-obrigatorios">* Campos obrigatórios</p>
         </div>
 
-        <!-- Rodapé da Tabela com Paginação -->
-        <div class="rodape-tabela">
-          <span class="contagem-resultados">Mostrando 1–3 de 1.284 artistas</span>
+        <!-- Coluna Direita -->
+        <aside class="coluna-direita">
+          <!-- Cartão Foto do Artista -->
+          <section class="cartao-bloco cartao-foto">
+            <h2>Foto do artista</h2>
 
-          <div class="paginacao">
-            <button type="button" class="pagina-seta" aria-label="Página anterior">&lsaquo;</button>
-            <button type="button" class="pagina-numero ativa">1</button>
-            <button type="button" class="pagina-numero">2</button>
-            <button type="button" class="pagina-numero">3</button>
-            <span class="pagina-reticencias">...</span>
-            <button type="button" class="pagina-seta" aria-label="Próxima página">&rsaquo;</button>
-          </div>
-        </div>
-      </section>
+            <label for="input-foto-artista" class="zona-upload-foto" id="zona-upload-foto">
+              <input type="file" id="input-foto-artista" accept="image/jpeg,image/png" hidden>
+              <img src="" alt="Pré-visualização da foto do artista" id="preview-foto-artista" class="imagem-preview-foto oculto">
 
-      <!-- Cartão de Dica Inferior -->
-      <section class="cartao-dica-artistas">
-        <h2>Novas vozes começam aqui.</h2>
-        <p>Cadastre a biografia, a foto e o gênero de um artista para preparar sua estreia no MusicHub.</p>
-        <span class="dica-roxa">Dica: vincule as músicas ao perfil para manter o catálogo organizado.</span>
-      </section>
+              <div class="conteudo-placeholder-foto" id="placeholder-foto">
+                <div class="icone-upload-foto">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="17 8 12 3 7 8"/>
+                    <line x1="12" y1="3" x2="12" y2="15"/>
+                  </svg>
+                </div>
+                <strong>Adicionar foto</strong>
+              </div>
+            </label>
+
+            <div class="notas-foto">
+              <span>JPG ou PNG &bull; Até 5 MB</span>
+              <small>Prefira um retrato centralizado.</small>
+            </div>
+          </section>
+
+          <!-- Cartão Visibilidade -->
+          <section class="cartao-bloco">
+            <h2>Visibilidade</h2>
+
+            <div class="grupo-campo">
+              <label for="status-artista">Status do artista</label>
+              <div class="campo-select">
+                <select id="status-artista" name="status">
+                  <option value="ativo" selected>Ativo</option>
+                  <option value="inativo">Inativo</option>
+                </select>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </form>
     </main>
   </div>
 
-  <script src="listar-artistas.js"></script>
+  <script src="novo-artista.js"></script>
 </body>
 </html>
