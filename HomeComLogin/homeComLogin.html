@@ -8,242 +8,245 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="homeComLogin.css">
+  <link rel="stylesheet" href="sidebar.css">
 </head>
-<body>
+<body class="com-aside">
 
-  <div class="aplicativo">
-    <!-- Barra Lateral Esquerda -->
-    <aside class="barra-lateral">
-      <a href="index.html" class="marca">
-        <img src="../VisaoAdm.imgs/Logo1.svg" alt="Logo MusicHub" class="icone-marca">
-        <span>MusicHub</span>
+  <!-- Barra Lateral Esquerda Retrátil -->
+  <aside class="barra-lateral" id="barra-lateral">
+    <button type="button" class="botao-toggle-aside" id="toggle-aside" aria-label="Abrir ou fechar menu lateral" title="Recolher/Expandir menu">
+      &#10094;
+    </button>
+
+    <a href="index.html" class="marca">
+      <img src="../VisaoAdm.imgs/Logo1.svg" alt="Logo MusicHub" class="icone-marca">
+      <span>MusicHub</span>
+    </a>
+
+    <nav class="menu-principal">
+      <a href="inicio.html" class="item-menu ativo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/>
+        </svg>
+        <span>Início</span>
+      </a>
+      <a href="index.html" class="item-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <span>Buscar</span>
+      </a>
+      <a href="playlists.html" class="item-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 19V5m5 14V5m5 14l4-13"/>
+        </svg>
+        <span>Sua biblioteca</span>
+      </a>
+    </nav>
+
+    <div class="secao-colecao">
+      <div class="cabecalho-colecao">
+        <span>SUA COLEÇÃO</span>
+        <a href="editar-playlist.html" class="botao-adicionar" aria-label="Criar playlist">+</a>
+      </div>
+
+      <a href="favoritas.html" class="item-curtidas">
+        <div class="icone-curtidas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10z"/>
+          </svg>
+        </div>
+        <div class="info-curtidas">
+          <strong>Músicas curtidas</strong>
+          <span>128 músicas</span>
+        </div>
       </a>
 
-      <nav class="menu-principal">
-        <a href="inicio.html" class="item-menu ativo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/>
-          </svg>
-          <span>Início</span>
-        </a>
-        <a href="#" class="item-menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="7"/>
-            <path d="M20 20l-3.5-3.5"/>
-          </svg>
-          <span>Buscar</span>
-        </a>
-        <a href="playlists.html" class="item-menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 19V5m5 14V5m5 14l4-13"/>
-          </svg>
-          <span>Sua biblioteca</span>
-        </a>
-      </nav>
+      <ul class="lista-playlists-lateral">
+        <li><a href="editar-playlist.html">No meu repeat</a></li>
+        <li><a href="editar-playlist.html">Viagem sem pressa</a></li>
+        <li><a href="editar-playlist.html">Para criar</a></li>
+        <li><a href="editar-playlist.html">Descobertas da semana</a></li>
+      </ul>
+    </div>
+  </aside>
 
-      <div class="secao-colecao">
-        <div class="cabecalho-colecao">
-          <span>SUA COLEÇÃO</span>
-          <button type="button" class="botao-adicionar" aria-label="Criar playlist">+</button>
-        </div>
-
-        <a href="favoritas.html" class="item-curtidas">
-          <div class="icone-curtidas">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10z"/>
-            </svg>
-          </div>
-          <div class="info-curtidas">
-            <strong>Músicas curtidas</strong>
-            <span>128 músicas</span>
-          </div>
-        </a>
-
-        <ul class="lista-playlists-lateral">
-          <li><a href="editar-playlist.html">No meu repeat</a></li>
-          <li><a href="editar-playlist.html">Viagem sem pressa</a></li>
-          <li><a href="editar-playlist.html">Para criar</a></li>
-          <li><a href="editar-playlist.html">Descobertas da semana</a></li>
-        </ul>
+  <!-- Conteúdo Principal -->
+  <main class="conteudo-principal">
+    <!-- Barra Superior -->
+    <header class="barra-superior">
+      <div class="campo-busca">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input type="text" placeholder="O que você quer ouvir hoje?">
       </div>
-    </aside>
 
-    <!-- Conteúdo Principal -->
-    <main class="conteudo-principal">
-      <!-- Barra Superior -->
-      <header class="barra-superior">
-        <div class="campo-busca">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="7"/>
-            <path d="M20 20l-3.5-3.5"/>
+      <div class="perfil-usuario">
+        <button type="button" class="botao-notificacao" aria-label="Notificações">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
           </svg>
-          <input type="text" placeholder="O que você quer ouvir hoje?">
-        </div>
+        </button>
+        <a href="perfil.html" class="avatar-usuario">
+          <img src="../VisaoAdm.imgs/fotoMoca.avif" alt="Ana">
+          <span>Ana</span>
+        </a>
+      </div>
+    </header>
 
-        <div class="perfil-usuario">
-          <button type="button" class="botao-notificacao" aria-label="Notificações">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
-              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
-            </svg>
-          </button>
-          <a href="perfil.html" class="avatar-usuario">
-            <img src="../VisaoAdm.imgs/fotoMoca.avif" >
-            <span>Ana</span>
-          </a>
-        </div>
-      </header>
+    <!-- Navegação em Abas -->
+    <nav class="abas-navegacao" aria-label="Navegação principal">
+      <a href="inicio.html" class="aba-item ativo">Início</a>
+      <a href="index.html" class="aba-item">Explorar</a>
+      <a href="playlists.html" class="aba-item">Playlists</a>
+      <a href="favoritas.html" class="aba-item">Favoritas</a>
+    </nav>
 
-    
-      <nav class="abas-navegacao" aria-label="Navegação principal">
-        <a href="inicio.html" class="aba-item ativo">Início</a>
-        <a href="index.html" class="aba-item">Explorar</a>
-        <a href="playlists.html" class="aba-item">Playlists</a>
-        <a href="favoritas.html" class="aba-item">Favoritas</a>
-      </nav>
+    <!-- Banner Destaque -->
+    <section class="banner-destaque">
+      <div class="texto-banner">
+        <span class="selo-banner">FEITO PARA O SEU MOMENTO</span>
+        <h1>Encontre sua<br>nova frequência.</h1>
+        <p>Dê play em descobertas que combinam com você.</p>
+      </div>
 
-      <!-- Banner Destaque -->
-      <section class="banner-destaque">
-        <div class="texto-banner">
-          <span class="selo-banner">FEITO PARA O SEU MOMENTO</span>
-          <h1>Encontre sua<br>nova frequência.</h1>
-          <p>Dê play em descobertas que combinam com você.</p>
-        </div>
+      <div class="acao-banner">
+        <button type="button" class="botao-ouvir">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+          <span>Ouvir agora</span>
+        </button>
+      </div>
 
-        <div class="acao-banner">
-          <button type="button" class="botao-ouvir">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-            <span>Ouvir agora</span>
-          </button>
-        </div>
+      <div class="imagem-banner">
+        <img src="../VisaoAdm.imgs/cantor5.png" alt="Descobertas musicais">
+      </div>
+    </section>
 
-        <div class="imagem-banner">
-          <img src="../VisaoAdm.imgs/cantor5.png" alt="Descobertas musicais">
-        </div>
-      </section>
+    <!-- Saudação e Tocados Recentemente -->
+    <section class="secao-dashboard">
+      <h2 class="saudacao">Boa tarde, Ana</h2>
 
-      <!-- Saudação e Tocados Recentemente -->
-      <section class="secao-dashboard">
-        <h2 class="saudacao">Boa tarde, Ana</h2>
+      <div class="cabecalho-bloco">
+        <h3>Tocados recentemente</h3>
+        <a href="playlists.html" class="link-ver-tudo">Ver tudo</a>
+      </div>
 
-        <div class="cabecalho-bloco">
-          <h3>Tocados recentemente</h3>
-          <a href="#" class="link-ver-tudo">Ver tudo</a>
-        </div>
-
-        <div class="grade-recentes">
-          <article class="cartao-horizontal">
-            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=200&q=80" alt="Depois da meia-noite">
-            <div class="info-horizontal">
-              <h4>Depois da meia-noite</h4>
-              <p>Playlist &bull; MusicHub</p>
-            </div>
-          </article>
-
-          <article class="cartao-horizontal">
-            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=200&q=80" alt="Sol de domingo">
-            <div class="info-horizontal">
-              <h4>Sol de domingo</h4>
-              <p>Playlist &bull; MusicHub</p>
-            </div>
-          </article>
-
-          <article class="cartao-horizontal">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=200&q=80" alt="Frequência urbana">
-            <div class="info-horizontal">
-              <h4>Frequência urbana</h4>
-              <p>Playlist &bull; MusicHub</p>
-            </div>
-          </article>
-
-          <article class="cartao-horizontal">
-            <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=200&q=80" alt="Modo foco">
-            <div class="info-horizontal">
-              <h4>Modo foco</h4>
-              <p>Playlist &bull; MusicHub</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Lançamentos que merecem o play -->
-      <section class="secao-dashboard">
-        <div class="cabecalho-bloco">
-          <h2 class="titulo-secao">Lançamentos que merecem o play</h2>
-          <a href="#" class="link-ver-tudo">Ver tudo</a>
-        </div>
-
-        <div class="grade-lancamentos">
-          <article class="cartao-album">
-            <div class="capa-album">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80" alt="Dias de sol">
-            </div>
-            <h4>Dias de sol</h4>
-            <p>Zé Neto &amp; Cristiano &bull; Single</p>
-          </article>
-
-          <article class="cartao-album">
-            <div class="capa-album">
-              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&q=80" alt="Cidade azul">
-            </div>
-            <h4>Cidade azul</h4>
-            <p>Beyoncé &bull; Álbum</p>
-          </article>
-
-          <article class="cartao-album">
-            <div class="capa-album">
-              <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=500&q=80" alt="Raízes">
-            </div>
-            <h4>Raízes</h4>
-            <p>Anitta &bull; EP</p>
-          </article>
-
-          <article class="cartao-album">
-            <div class="capa-album">
-              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=500&q=80" alt="Entre órbitas">
-            </div>
-            <h4>Entre órbitas</h4>
-            <p>Rihanna &bull; Álbum</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Artistas recomendados -->
-      <section class="secao-dashboard secao-ultima">
-        <div class="cabecalho-bloco">
-          <h2 class="titulo-secao">Artistas recomendados</h2>
-        </div>
-
-        <div class="grade-artistas">
-          <div class="item-artista">
-            <img src="../VisaoAdm.imgs/cantor1.png"  class="foto-artista">
-            <div class="info-artista">
-              <h4>Zé Neto &amp; Cristiano</h4>
-              <p>Sertanejo</p>
-            </div>
+      <div class="grade-recentes">
+        <article class="cartao-horizontal">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=200&q=80" alt="Depois da meia-noite">
+          <div class="info-horizontal">
+            <h4>Depois da meia-noite</h4>
+            <p>Playlist &bull; MusicHub</p>
           </div>
+        </article>
 
-          <div class="item-artista">
-            <img src="../VisaoAdm.imgs/cantor2.png"  class="foto-artista">
-            <div class="info-artista">
-              <h4>Beyoncé</h4>
-              <p>Pop &amp; R&amp;B</p>
-            </div>
+        <article class="cartao-horizontal">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=200&q=80" alt="Sol de domingo">
+          <div class="info-horizontal">
+            <h4>Sol de domingo</h4>
+            <p>Playlist &bull; MusicHub</p>
           </div>
+        </article>
 
-          <div class="item-artista">
-            <img src="../VisaoAdm.imgs/cantor3.png"  class="foto-artista">
-            <div class="info-artista">
-              <h4>Anitta</h4>
-              <p>Pop &amp; Funk</p>
-            </div>
+        <article class="cartao-horizontal">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=200&q=80" alt="Frequência urbana">
+          <div class="info-horizontal">
+            <h4>Frequência urbana</h4>
+            <p>Playlist &bull; MusicHub</p>
+          </div>
+        </article>
+
+        <article class="cartao-horizontal">
+          <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=200&q=80" alt="Modo foco">
+          <div class="info-horizontal">
+            <h4>Modo foco</h4>
+            <p>Playlist &bull; MusicHub</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lançamentos que merecem o play -->
+    <section class="secao-dashboard">
+      <div class="cabecalho-bloco">
+        <h2 class="titulo-secao">Lançamentos que merecem o play</h2>
+        <a href="index.html" class="link-ver-tudo">Ver tudo</a>
+      </div>
+
+      <div class="grade-lancamentos">
+        <article class="cartao-album">
+          <div class="capa-album">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80" alt="Dias de sol">
+          </div>
+          <h4>Dias de sol</h4>
+          <p>Zé Neto &amp; Cristiano &bull; Single</p>
+        </article>
+
+        <article class="cartao-album">
+          <div class="capa-album">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&q=80" alt="Cidade azul">
+          </div>
+          <h4>Cidade azul</h4>
+          <p>Beyoncé &bull; Álbum</p>
+        </article>
+
+        <article class="cartao-album">
+          <div class="capa-album">
+            <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=500&q=80" alt="Raízes">
+          </div>
+          <h4>Raízes</h4>
+          <p>Anitta &bull; EP</p>
+        </article>
+
+        <article class="cartao-album">
+          <div class="capa-album">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=500&q=80" alt="Entre órbitas">
+          </div>
+          <h4>Entre órbitas</h4>
+          <p>Rihanna &bull; Álbum</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Artistas recomendados -->
+    <section class="secao-dashboard secao-ultima">
+      <div class="cabecalho-bloco">
+        <h2 class="titulo-secao">Artistas recomendados</h2>
+      </div>
+
+      <div class="grade-artistas">
+        <div class="item-artista">
+          <img src="../VisaoAdm.imgs/cantor1.png" class="foto-artista">
+          <div class="info-artista">
+            <h4>Zé Neto &amp; Cristiano</h4>
+            <p>Sertanejo</p>
           </div>
         </div>
-      </section>
-    </main>
-  </div>
+
+        <div class="item-artista">
+          <img src="../VisaoAdm.imgs/cantor2.png"  class="foto-artista">
+          <div class="info-artista">
+            <h4>Beyoncé</h4>
+            <p>Pop &amp; R&amp;B</p>
+          </div>
+        </div>
+
+        <div class="item-artista">
+          <img src="../VisaoAdm.imgs/cantor3.png"  class="foto-artista">
+          <div class="info-artista">
+            <h4>Anitta</h4>
+            <p>Pop &amp; Funk</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Barra Inferior do Reprodutor (Player) -->
   <footer class="barra-reprodutor">
@@ -320,5 +323,6 @@
     </div>
   </footer>
 
+  <script src="sidebar.js"></script>
 </body>
 </html>
